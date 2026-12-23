@@ -1,21 +1,151 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy · Chat Exporter for Tipsy &amp; Popia</title>
-<style>body{margin:0 auto;padding:clamp(18px,5vw,60px);max-width:710px;background:#161618;color:#e5e3df;font:17px/1.65 system-ui}header,b,a{color:#ffb260}h1,h2{color:white;line-height:1.2}h1{font-size:2.5em;margin:25px 0}h2{font-size:1.25em;margin:1.7em 0 .4em}p{margin:.6em 0}section{border-left:3px solid #ff9500;padding:2px 20px;background:#222225}footer{margin-top:36px;border-top:1px solid #444;padding-top:20px;font-size:14px}</style>
-<header>Chat Exporter for Tipsy &amp; Popia · ushinn_jp</header>
-<h1>Privacy Policy</h1>
-<section><p>Chat Exporter helps you save character and story details and selected text chats on your device. It contacts the source service to retrieve the information you request. The developer does not receive your chats, account credentials or ZIP files through the extension.</p></section>
+<style>body{margin:0 auto;padding:clamp(16px,5vw,58px);max-width:730px;background:#161618;color:#e5e3df;font:17px/1.7 system-ui;overflow-wrap:anywhere}header,a{color:#ffb260}header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:6px}header{justify-content:space-between;font-size:15px;font-weight:650}nav{margin:24px 0}nav a{font-size:14px;padding:5px 11px;border-radius:18px;color:#ddd;text-decoration:none;background:#29292c}nav a[aria-current],nav a:hover{background:#ffab48;color:#161618}h1,h2{color:white;line-height:1.3}h1{font-size:clamp(30px,6vw,42px);margin:20px 0 4px}h2{font-size:1.27em;margin:1.65em 0 .4em}p{margin:.75em 0}section{border-left:3px solid #ff9500;padding:1px 18px;background:#222225;margin-top:24px}footer{margin-top:36px;border-top:1px solid #444;padding-top:20px}footer,small,header span{color:#bbb;font-size:14px}</style>
+<header>Chat Exporter for Tipsy &amp; Popia <span>ushinn_jp</span></header><nav aria-label="Language"><a href="#en" lang="en">English</a><a href="#zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" lang="zh-Hant">繁體中文</a><a href="#ja" lang="ja">日本語</a><a href="#ko" lang="ko">한국어</a></nav><main><article lang="en" id="en"><h1>Privacy Policy</h1><small>Effective and last updated · <time datetime="2026-12-23">2026-12-23</time></small>
+<section><p>Chat Exporter saves character and story details and selected text chats on your device. The extension does not send your chats, sign-in credentials or ZIP files to the developer.</p></section>
 <h2>When you open the extension</h2>
 <p>The extension checks the tab you opened it from and uses the URLs and titles of accessible Tipsy and Popia tabs to help you choose a source. It reads Chrome’s interface language to display the controls. It does not read your browsing history.</p>
-<h2>When you access a source</h2>
-<p>After you grant site access and request a list or the current page, the extension reads the site language, account identifier, display name and existing session token in the source tab. It uses these to identify the signed-in account, detect a change of account and request data from that service. It does not ask for your password.</p>
-<p>Requests go over HTTPS to api.tipsy.chat for Tipsy or api.onlyside.ai for Popia. They can include the site’s authentication token, account or content identifiers, language and pagination information. The source service receives these requests under its own privacy practices. Tokens are not written to your ZIP.</p>
-<h2>What it reads and saves</h2>
-<p>Depending on your choices, the extension reads lists, character and story profiles, story members, opening text and conversation details such as titles, counts, dates and identifiers. If a Tipsy opening is missing, the extension may check the first message in the current chat as indicated on screen, even for a profile-only export.</p>
-<p>For chat exports, it requests the histories you select when you start. It may process more messages than fit in the final file. A ZIP can contain profile text, names, source identifiers, selected messages, speaker information and timestamps. Messages may themselves contain personal information.</p>
-<h2>Where the data goes</h2>
-<p>The extension builds your file locally. It has no developer-operated storage, analytics or advertising endpoint. It does not sell data, use it for advertising, train models on it or send your archive to another service. Its use of information follows the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
-<h2>How to remove data</h2>
-<p>Closing the extension tab clears its temporary working copy. This does not sign you out of the source site, delete the original chats or remove downloaded files. Site access may remain until you revoke it in Chrome’s extension settings.</p>
-<p>The ZIP is not encrypted. Anyone who can open it can read its contents. Save it in a private folder and delete it, extracted copies and any synced copies when you no longer need them.</p>
+<h2>How your sign-in is used</h2>
+<p>After you grant site access and request a list or details from the current page, the extension uses your existing sign-in on this device. You do not enter a password in the extension. It reads the site language, account ID and display name to identify the signed-in account, detect account changes and retrieve content in the source language.</p>
+<p>The extension uses the session token temporarily in your browser only to prepare and carry out exports you request for the signed-in account. It sends the token only to the corresponding source service. It does not keep a separate copy or include the token in the ZIP.</p>
+<p>Requests use HTTPS and go to api.tipsy.chat for Tipsy or api.onlyside.ai for Popia. They may include the token, account or content IDs, language and pagination parameters. Each service handles requests under its own privacy policy.</p>
+<h2>What the extension reads and exports</h2>
+<p>Depending on your choices, the extension reads lists, character and story profiles, story members, openings and conversation details such as titles, counts, dates and IDs. If a Tipsy opening is missing, the extension may, as indicated on screen, read the first character message already visible in the current chat even for a profile-only export.</p>
+<p>Popia may include a recent message preview with each conversation in its list. The extension ignores those previews. They are not displayed or used to build your ZIP.</p>
+<p>When you start a chat export, the extension requests histories for the conversations you selected. It may process more messages than fit in the file. The ZIP may contain profile text, names, source IDs, selected messages, speaker information and timestamps. The export summary may include the titles, IDs and status of selected chats that could not be included. Messages may contain personal information.</p>
+<h2>Where your data goes</h2>
+<p>The extension builds your ZIP on this device. It does not send data to developer-operated storage, analytics or advertising services. It does not sell data, use it for advertising or model training, or send your archive to another service. Its use of information follows the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+<h2>Your choices and deletion</h2>
+<p>You decide which sites to allow and which characters, stories and chats to export. Site access may remain until you revoke it. You can revoke access or uninstall the extension at any time in Chrome.</p>
+<p>Closing the extension tab clears its temporary working copy. It does not sign you out of the source site, delete original chats or remove downloads. The developer keeps no copy of your chats and cannot recover or delete your downloaded files for you.</p>
+<p>The ZIP is not encrypted. Anyone who can open it can read its contents. Keep it in a private folder and delete the file, extracted copies and any synced copies when no longer needed.</p>
+<h2>Content from other sites</h2>
+<p>Use the extension only for content you have the right to access and save. Follow the source site’s terms and respect the rights of creators and other users.</p>
+<h2>Changes to this policy</h2>
+<p>We may update this policy to reflect changes to the extension. We will publish updates on this page with a revised date.</p>
 <h2>Contact</h2>
-<p>For privacy questions, contact ushinn_jp at <a href="mailto:rodrick1008@gmail.com">rodrick1008@gmail.com</a>. Please do not send chat logs, ZIP files, passwords or session tokens.</p>
-<footer>Independent extension. Not affiliated with or endorsed by Tipsy or Popia.</footer></html>
+<p>For privacy questions, email ushinn_jp at <a href="mailto:rodrick1008@gmail.com">rodrick1008@gmail.com</a>. Please do not send chats, ZIP files, passwords or session tokens.</p>
+<footer>Independent extension. Not affiliated with or endorsed by Tipsy or Popia.</footer>
+</article><article lang="zh-Hans" id="zh-Hans"><h1>隐私政策</h1><small>生效及最近更新日期 · <time datetime="2026-12-23">2026-12-23</time></small>
+<section><p>Chat Exporter 帮助您在自己的设备上保存角色资料、故事资料和选定的文字聊天记录。插件不会向开发者发送您的聊天记录、登录凭据或 ZIP 文件。</p></section>
+<h2>打开插件时</h2>
+<p>插件会检查您打开插件时所在的标签页，并使用可访问的 Tipsy 和 Popia 标签页的网址和标题，帮助您选择来源。插件会读取 Chrome 的界面语言来显示操作界面，不会读取您的浏览历史记录。</p>
+<h2>如何使用您的登录状态</h2>
+<p>您授予网站访问权限并请求加载列表或查看当前页面的资料后，插件会使用您在本机已有的登录状态。您无需在插件中输入密码。插件会读取网站语言、账号标识和显示名称，以识别当前登录账号、检测账号变化，并按原站语言获取内容。</p>
+<p>插件仅在本机浏览器中临时使用登录令牌，仅用于准备和执行您主动请求的导出操作，范围限于当前登录账号可访问的数据。插件只将令牌发送给对应的来源网站，不单独保存令牌，也不会将其写入 ZIP 文件。</p>
+<p>请求通过 HTTPS 发送到 Tipsy 的 api.tipsy.chat 或 Popia 的 api.onlyside.ai，可能包含令牌、账号或内容标识、语言及分页参数。各网站按照自身的隐私政策处理这些请求。</p>
+<h2>读取和导出的内容</h2>
+<p>根据您的选择，插件会读取列表、角色和故事资料、故事成员、开场白，以及会话标题、数量、日期和标识等信息。如果 Tipsy 缺少开场白，即使您仅导出角色资料，插件也可能按照界面提示读取当前聊天页面上已显示的首条角色消息。</p>
+<p>Popia 返回会话列表时，可能会附带各会话的最近消息预览。插件会忽略这些预览，不会展示它们，也不会用它们生成 ZIP 文件。</p>
+<p>当您开始导出聊天记录时，插件会请求您所选会话的历史记录。实际处理的消息数可能超过文件所能容纳的数量。ZIP 文件可能包含资料文本、名称、来源标识、选定的消息、发言人信息和时间戳。导出摘要可能列出已选但未能导出的会话标题、标识和状态。消息本身可能包含个人信息。</p>
+<h2>数据去向</h2>
+<p>插件在本机生成 ZIP 文件，不会向开发者运营的存储、分析或广告服务发送数据。插件不会出售数据，不会将数据用于广告或模型训练，也不会将导出文件发送到其他服务。插件对信息的使用遵循 Chrome 应用商店用户数据政策，包括有限使用（Limited Use）要求。</p>
+<h2>您的选择与数据删除</h2>
+<p>您可以决定允许访问哪些网站，以及导出哪些角色、故事和会话。网站访问权限可能会保留至您撤销授权。您可以随时在 Chrome 中撤销权限或卸载插件。</p>
+<p>关闭插件标签页会清除临时工作副本，不会使您退出来源网站，也不会删除原始聊天记录或已下载的文件。开发者不保留您的聊天记录副本，无法代您恢复或删除已下载的文件。</p>
+<p>ZIP 文件未加密。任何能打开文件的人都能阅读其中的内容。请将文件保存在私人文件夹中，不再需要时请删除文件、解压后的副本及所有同步副本。</p>
+<h2>第三方网站内容</h2>
+<p>请仅使用本插件保存您有权访问和保存的内容。请遵守来源网站的服务条款，并尊重内容创作者及其他用户的权利。</p>
+<h2>隐私政策变更</h2>
+<p>我们可能会根据插件功能的变化更新本政策。更新内容将在本页公布，并注明新的更新日期。</p>
+<h2>联系我们</h2>
+<p>如有隐私问题，请通过 <a href="mailto:rodrick1008@gmail.com">rodrick1008@gmail.com</a> 联系 ushinn_jp。请勿发送聊天记录、ZIP 文件、密码或登录令牌。</p>
+<footer>本插件独立开发，与 Tipsy 或 Popia 无隶属关系，也未获得其官方背书。</footer>
+</article><article lang="zh-Hant" id="zh-Hant"><h1>隱私權政策</h1><small>生效及最近更新日期 · <time datetime="2026-12-23">2026-12-23</time></small>
+<section><p>Chat Exporter 協助您在自己的裝置上儲存角色資料、故事資料及選取的文字聊天記錄。擴充功能不會將您的聊天記錄、登入憑證或 ZIP 檔案傳送給開發者。</p></section>
+<h2>開啟擴充功能時</h2>
+<p>擴充功能會檢查您啟動它時所在的分頁，並利用可存取的 Tipsy 和 Popia 分頁網址與標題，協助您選擇來源。擴充功能會讀取 Chrome 的介面語言來顯示操作介面，不會讀取您的瀏覽記錄。</p>
+<h2>如何使用您的登入狀態</h2>
+<p>您授予網站存取權並要求載入清單或查看目前頁面的資料後，擴充功能會使用您在這部裝置上現有的登入狀態。您無須在擴充功能中輸入密碼。擴充功能會讀取網站語言、帳號識別碼和顯示名稱，以辨識目前登入的帳號、偵測帳號變更，並依原網站的語言取得內容。</p>
+<p>擴充功能僅在本機瀏覽器中暫時使用登入權杖，目的是準備及執行您主動要求的目前帳號資料匯出作業。權杖只會傳送給對應的來源網站，擴充功能不會另行儲存權杖，也不會將其寫入 ZIP 檔案。</p>
+<p>請求會透過 HTTPS 傳送至 Tipsy 的 api.tipsy.chat 或 Popia 的 api.onlyside.ai，可能包含權杖、帳號或內容識別碼、語言及分頁參數。各網站依自身的隱私權政策處理這些請求。</p>
+<h2>讀取及匯出的內容</h2>
+<p>依照您的選擇，擴充功能會讀取清單、角色與故事資料、故事成員、開場白，以及對話標題、數量、日期與識別碼等資訊。如果 Tipsy 缺少開場白，即使您只匯出角色資料，擴充功能也可能依照畫面提示讀取目前聊天頁面已顯示的第一則角色訊息。</p>
+<p>Popia 傳回對話清單時，可能會附上各段對話的最新訊息預覽。擴充功能會忽略這些預覽，不會顯示預覽，也不會用預覽產生 ZIP 檔案。</p>
+<p>當您開始匯出聊天記錄時，擴充功能會要求取得所選對話的歷史記錄。實際處理的訊息數可能超過檔案可容納的數量。ZIP 檔案可能包含資料文字、名稱、來源識別碼、選取的訊息、發言者資訊和時間戳記。匯出摘要可能列出已選取但未能匯出的對話標題、識別碼與狀態。訊息本身可能含有個人資料。</p>
+<h2>資料去向</h2>
+<p>擴充功能在本機產生 ZIP 檔案，不會將資料傳送至開發者營運的儲存、分析或廣告服務。擴充功能不會出售資料、將資料用於廣告或模型訓練，也不會將匯出檔案傳送至其他服務。擴充功能對資訊的使用遵循 Chrome 線上應用程式商店使用者資料政策，包括有限使用（Limited Use）規定。</p>
+<h2>您的選擇與資料刪除</h2>
+<p>您可以決定允許存取哪些網站，以及匯出哪些角色、故事及對話。網站存取權可能會保留至您撤銷授權。您可以隨時在 Chrome 中撤銷權限或解除安裝擴充功能。</p>
+<p>關閉擴充功能分頁會清除暫存的工作副本，不會讓您登出來源網站，也不會刪除原始聊天記錄或已下載的檔案。開發者不保留您的聊天記錄副本，無法代您還原或刪除已下載的檔案。</p>
+<p>ZIP 檔案未加密。任何能開啟檔案的人都能閱讀其中的內容。請將檔案存放在私人資料夾中，不再需要時請刪除檔案、解壓縮後的副本及所有同步副本。</p>
+<h2>第三方網站內容</h2>
+<p>請僅使用本擴充功能儲存您有權存取及儲存的內容。請遵守來源網站的服務條款，並尊重內容創作者及其他使用者的權利。</p>
+<h2>隱私權政策變更</h2>
+<p>我們可能會因應擴充功能的變更更新本政策。更新內容將於本頁公布，並註明新的更新日期。</p>
+<h2>聯絡我們</h2>
+<p>如有隱私權相關問題，請透過 <a href="mailto:rodrick1008@gmail.com">rodrick1008@gmail.com</a> 聯絡 ushinn_jp。請勿傳送聊天記錄、ZIP 檔案、密碼或登入權杖。</p>
+<footer>本擴充功能獨立開發，與 Tipsy 或 Popia 無隸屬關係，也未獲其官方背書。</footer>
+</article><article lang="ja" id="ja"><h1>プライバシーポリシー</h1><small>発効日・最終更新日 · <time datetime="2026-12-23">2026-12-23</time></small>
+<section><p>Chat Exporter は、キャラクターやストーリーの情報と、選択したテキストチャットをお使いの端末に保存するための拡張機能です。チャット履歴、ログイン認証情報、ZIP ファイルを開発者に送信することはありません。</p></section>
+<h2>拡張機能を開いたとき</h2>
+<p>拡張機能を起動したタブを確認し、アクセス可能な Tipsy と Popia のタブの URL とタイトルを使って、エクスポート元の選択肢を表示します。画面の表示には Chrome の表示言語を使用します。閲覧履歴は読み取りません。</p>
+<h2>ログイン情報の利用</h2>
+<p>サイトへのアクセスを許可し、一覧の読み込みや現在のページの詳細表示をリクエストすると、この端末でのログイン状態を利用します。拡張機能にパスワードを入力する必要はありません。ログイン中のアカウントの確認、アカウントの切り替えの検出、元のサイトの言語での情報取得のために、サイトの言語、アカウント ID、表示名を読み取ります。</p>
+<p>拡張機能は、ログイン中のアカウントについてご自身が依頼したエクスポートの準備と実行に限り、この端末のブラウザ内でセッショントークンを一時的に使用します。トークンの送信先は対応する元のサービスのみです。拡張機能がトークンを別途保存したり、ZIP ファイルに含めたりすることはありません。</p>
+<p>リクエストは HTTPS で Tipsy の api.tipsy.chat または Popia の api.onlyside.ai に送信されます。トークン、アカウントやコンテンツの ID、言語、ページ指定情報が含まれる場合があります。各サービスは自らのプライバシーポリシーに従ってリクエストを処理します。</p>
+<h2>読み取りとエクスポートの対象</h2>
+<p>選択内容に応じて、一覧、キャラクターやストーリーのプロフィール、登場人物、冒頭のメッセージ、会話のタイトル、件数、日付、ID などを読み取ります。Tipsy で冒頭のメッセージが見つからない場合、プロフィールのみのエクスポートでも、画面の案内に従い、現在のチャットに表示されているキャラクターの最初のメッセージを読み取ることがあります。</p>
+<p>Popia の会話一覧には、各会話の直近のメッセージのプレビューが含まれる場合があります。拡張機能はこのプレビューを無視し、表示にも ZIP ファイルの作成にも使用しません。</p>
+<p>チャットのエクスポートを開始すると、選択した会話の履歴をリクエストします。ファイルに収まる件数を超えるメッセージを処理する場合があります。ZIP ファイルにはプロフィールの文章、名前、元のサイトの ID、選択したメッセージ、発言者情報、日時が含まれる場合があります。選択した会話のうち出力できなかったものについては、タイトル、ID、処理状況がエクスポート結果の概要に含まれることがあります。メッセージには個人情報が含まれる場合があります。</p>
+<h2>データの取り扱い</h2>
+<p>ZIP ファイルはこの端末上で作成します。開発者が運営するストレージ、分析、広告サービスにデータを送信しません。データの販売、広告やモデルの学習への利用、他のサービスへのファイル送信は行いません。情報の利用は、限定使用（Limited Use）の要件を含む Chrome ウェブストアのユーザーデータポリシーに従います。</p>
+<h2>ご自身での管理と削除</h2>
+<p>アクセスを許可するサイトと、エクスポートするキャラクター、ストーリー、会話はご自身で選べます。アクセス権は取り消すまで残る場合があります。Chrome でいつでも権限を取り消したり、拡張機能を削除したりできます。</p>
+<p>拡張機能のタブを閉じると、作業用の一時コピーは削除されます。元のサイトからログアウトすることはなく、元のチャットやダウンロード済みのファイルも削除されません。開発者はチャットのコピーを保管していないため、ダウンロード済みのファイルを復元したり削除したりすることはできません。</p>
+<p>ZIP ファイルは暗号化されていません。開ける人は誰でも内容を読めます。ご自身だけがアクセスできるフォルダに保存し、不要になったら展開済みのファイルや同期先のコピーも含めて削除してください。</p>
+<h2>第三者のサイトのコンテンツ</h2>
+<p>アクセスと保存の権利をお持ちのコンテンツにのみご利用ください。元のサイトの利用規約を守り、制作者や他の利用者の権利を尊重してください。</p>
+<h2>ポリシーの変更</h2>
+<p>拡張機能の変更に伴い、本ポリシーを更新する場合があります。改定内容は更新日とともにこのページに掲載します。</p>
+<h2>お問い合わせ</h2>
+<p>プライバシーに関するお問い合わせは ushinn_jp（<a href="mailto:rodrick1008@gmail.com">rodrick1008@gmail.com</a>）までお願いします。チャット履歴、ZIP ファイル、パスワード、セッショントークンは送らないでください。</p>
+<footer>本拡張機能は独立して開発されており、Tipsy や Popia との提携関係はなく、両社の公認も受けていません。</footer>
+</article><article lang="ko" id="ko"><h1>개인정보 처리방침</h1><small>시행일 및 최종 수정일 · <time datetime="2026-12-23">2026-12-23</time></small>
+<section><p>Chat Exporter는 캐릭터와 스토리 정보, 선택한 텍스트 대화를 사용자의 기기에 저장할 수 있도록 돕습니다. 확장 프로그램은 대화 기록, 로그인 인증 정보 또는 ZIP 파일을 개발자에게 보내지 않습니다.</p></section>
+<h2>확장 프로그램을 열 때</h2>
+<p>확장 프로그램을 실행한 탭을 확인하고 접근 권한이 있는 Tipsy 및 Popia 탭의 주소와 제목을 이용해 내보낼 사이트를 선택할 수 있도록 합니다. 화면을 표시하기 위해 Chrome의 인터페이스 언어를 확인합니다. 방문 기록은 읽지 않습니다.</p>
+<h2>로그인 정보 사용 방식</h2>
+<p>사이트 접근을 허용하고 목록이나 현재 페이지의 상세 정보를 요청하면 이 기기에서 이미 로그인한 상태를 이용합니다. 확장 프로그램에 비밀번호를 입력할 필요가 없습니다. 로그인한 계정과 계정 변경 여부를 확인하고 원본 사이트의 언어로 콘텐츠를 가져오기 위해 사이트 언어, 계정 ID 및 표시 이름을 읽습니다.</p>
+<p>확장 프로그램은 현재 로그인된 계정에서 사용자가 직접 요청한 내보내기를 준비하고 실행하는 용도로만 이 기기의 브라우저에서 세션 토큰을 일시적으로 사용합니다. 해당 토큰은 원본 사이트의 서비스에만 전송하며 별도로 저장하거나 ZIP 파일에 넣지 않습니다.</p>
+<p>요청은 HTTPS를 통해 Tipsy의 api.tipsy.chat 또는 Popia의 api.onlyside.ai로 전송됩니다. 요청에는 토큰, 계정 또는 콘텐츠 ID, 언어 및 페이지 지정 정보가 포함될 수 있습니다. 각 서비스는 자체 개인정보 처리방침에 따라 요청을 처리합니다.</p>
+<h2>읽고 내보내는 정보</h2>
+<p>사용자의 선택에 따라 목록, 캐릭터 및 스토리 프로필, 등장인물, 첫 메시지, 대화 제목, 개수, 날짜, ID 등의 정보를 읽습니다. Tipsy에서 첫 메시지 정보가 없는 경우 프로필만 내보낼 때도 화면 안내에 따라 현재 대화에 이미 표시된 캐릭터의 첫 메시지를 읽을 수 있습니다.</p>
+<p>Popia가 대화 목록을 보낼 때 각 대화의 최근 메시지 미리보기가 포함될 수 있습니다. 확장 프로그램은 이 미리보기를 무시하며 화면에 표시하거나 ZIP 파일을 만드는 데 사용하지 않습니다.</p>
+<p>대화 내보내기를 시작하면 선택한 대화의 기록을 요청합니다. 파일에 담을 수 있는 수보다 많은 메시지를 처리할 수 있습니다. ZIP 파일에는 프로필 텍스트, 이름, 원본 사이트의 ID, 선택한 메시지, 발화자 정보 및 시간 정보가 포함될 수 있습니다. 선택했지만 내보내지 못한 대화의 제목, ID 및 처리 상태가 내보내기 요약에 포함될 수 있습니다. 메시지에는 개인정보가 담겨 있을 수 있습니다.</p>
+<h2>데이터 처리 및 전송</h2>
+<p>ZIP 파일은 이 기기에서 만듭니다. 개발자가 운영하는 저장소, 분석 또는 광고 서비스에 데이터를 전송하지 않습니다. 데이터를 판매하거나 광고 또는 모델 학습에 사용하지 않으며 내보낸 파일을 다른 서비스에 보내지 않습니다. 정보 사용은 제한적 사용(Limited Use) 요건을 포함한 Chrome 웹 스토어 사용자 데이터 정책을 따릅니다.</p>
+<h2>사용자의 선택과 데이터 삭제</h2>
+<p>접근을 허용할 사이트와 내보낼 캐릭터, 스토리, 대화를 직접 선택할 수 있습니다. 사이트 접근 권한은 철회할 때까지 유지될 수 있습니다. Chrome에서 언제든지 권한을 철회하거나 확장 프로그램을 삭제할 수 있습니다.</p>
+<p>확장 프로그램 탭을 닫으면 임시 작업 사본이 삭제됩니다. 원본 사이트에서 로그아웃되거나 원래 대화 또는 다운로드한 파일이 삭제되지는 않습니다. 개발자는 대화 사본을 보관하지 않으므로 사용자가 다운로드한 파일을 대신 복구하거나 삭제할 수 없습니다.</p>
+<p>ZIP 파일은 암호화되지 않습니다. 파일을 열 수 있는 사람은 누구나 내용을 볼 수 있습니다. 개인 폴더에 보관하고 더 이상 필요하지 않으면 파일과 압축을 푼 사본, 동기화된 사본을 모두 삭제하세요.</p>
+<h2>외부 사이트의 콘텐츠</h2>
+<p>접근하고 저장할 권한이 있는 콘텐츠에만 이 확장 프로그램을 사용하세요. 원본 사이트의 이용약관을 준수하고 창작자와 다른 사용자의 권리를 존중해 주세요.</p>
+<h2>개인정보 처리방침 변경</h2>
+<p>확장 프로그램이 변경되면 이 방침을 수정할 수 있습니다. 변경 사항은 수정 날짜와 함께 이 페이지에 게시합니다.</p>
+<h2>문의</h2>
+<p>개인정보 관련 문의는 ushinn_jp(<a href="mailto:rodrick1008@gmail.com">rodrick1008@gmail.com</a>)에게 보내 주세요. 대화 기록, ZIP 파일, 비밀번호 또는 세션 토큰은 보내지 마세요.</p>
+<footer>이 확장 프로그램은 독립적으로 개발되었으며 Tipsy 또는 Popia와 제휴 관계가 없고 두 서비스의 공식 인증을 받지 않았습니다.</footer>
+</article></main><script>
+function language(tag){
+  const code=tag.toLowerCase().replaceAll('_','-');
+  const base=code.split('-')[0];
+  if(base==='zh'){
+    if(code.includes('-hans'))return 'zh-Hans';
+    return /-(hant|tw|hk|mo)(-|$)/.test(code)?'zh-Hant':'zh-Hans';
+  }
+  return ['ja','ko'].includes(base)?base:'en';
+}
+function show(){
+  const id=language(location.hash.slice(1)||navigator.language||'en');
+  for(const article of document.querySelectorAll('article')) article.hidden=article.id!==id;
+  for(const link of document.querySelectorAll('nav a')){
+    if(link.lang===id)link.setAttribute('aria-current','true');
+    else link.removeAttribute('aria-current');
+  }
+  document.documentElement.lang=id;
+  document.title=document.getElementById(id).querySelector('h1').textContent+' · Chat Exporter for Tipsy & Popia';
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);
+show();
+</script></html>
